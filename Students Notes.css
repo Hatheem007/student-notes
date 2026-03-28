@@ -1,0 +1,163 @@
+*{
+    padding: 0px;
+margin: 0px;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5px;
+    justify-content: end;
+  
+    
+    a{
+        padding: 10px;
+        cursor: pointer;
+      
+    }
+    background-color: aquamarine;
+    margin: 10px;
+    color: black;
+}
+
+body{
+    background-color: black;
+    color: white;
+  
+}
+
+.about{
+     h1{
+padding-bottom:20px;
+    }
+    border-radius: 10%;
+    padding: 10px;
+    margin: 10px;
+    height: 350px;
+    width: 450px;
+    background-color: aqua;
+color: black;
+font-size: 20px;
+}
+
+.purpose{
+    h1{
+      padding-bottom: 10px;  
+    }
+    
+      border-radius: 10%;
+    padding: 10px;
+    margin: 10px;
+    height: 350px;
+    width: 450px;
+    background-color: aqua;
+color: black;
+font-size: 20px;
+}
+
+.what{
+    h1{
+padding-bottom:20px;
+    }
+    border-radius: 10%;
+    padding: 10px;
+    margin: 10px;
+    height: 350px;
+    width: 450px;
+    background-color: aqua;
+color: black;
+font-size: 20px;
+}
+
+.keyfeatures{
+     h1{
+padding-bottom:20px;
+    }
+     border-radius: 10%;
+    padding: 10px;
+    margin: 10px;
+    height: 350px;
+    width: 450px;
+    background-color: aqua;
+color: black;
+font-size: 20px;
+}
+
+.instruction{
+    margin-top: 50px;
+  display: flex;
+  margin-bottom: 50px;
+
+}
+
+.points{
+    width: 97%;
+    height: fit-content;
+    background-color: aquamarine;
+    color: black;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 5px  ;
+}
+
+.contact{
+    margin: 10px;
+    padding: 2px;
+}
+
+.nav-notes{
+    border-radius: 5px;
+    padding: 5px;
+    justify-content: space-between;
+    background-color: aquamarine;
+    margin: 10px;
+    color: black;
+    display: flex;
+    a{
+       font-size: 30px;
+       padding-right: 20px;
+    }
+}
+
+.it-notes{
+    padding: 10px;
+    margin: 10px;
+width: 400px;
+height: 300px;
+border-radius: 5px;
+background-color: aquamarine;
+color: black;
+h1{
+    margin-bottom: 10px;
+}
+}
+
+.nav-bank{
+    border-radius: 5px;
+    padding: 10px;
+    
+    background-color: aquamarine;
+    margin: 10px;
+    color: black;
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    a{
+       font-size: 30px;
+    }
+}
+
+.it-bank{
+    padding: 10px;
+    margin: 10px;
+width: 400px;
+height: 300px;
+border-radius: 5px;
+background-color: aquamarine;
+color: black;
+h1{
+    margin-bottom: 20px;
+}
+}
+
+
